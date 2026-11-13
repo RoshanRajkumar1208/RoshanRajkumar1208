@@ -23,7 +23,7 @@ Four years of hands-on AppSec at **Oracle**, **Teradata** and **novomind**. M.Sc
 
 | Built | What it does |
 |---|---|
-| [**RAVEN**](https://roshanrajkumar1208.github.io/#tools) | Python CLI that automates vulnerability detection and security testing for REST APIs |
+| [**RAVEN**](https://github.com/RoshanRajkumar1208/raven) | Open-source REST API security scanner: reads OpenAPI, Swagger, Postman, Blueprint or HAR, checks every endpoint for misconfigurations and contract gaps, reports in HTML / SARIF |
 | [**Secure-Code Prompt Optimizer**](https://roshanrajkumar1208.github.io/#tools) | Evolves LLM prompts (GrIPS × EvoPrompt) so generated Python code has fewer vulnerabilities, scored by SAST |
 
 **Focus:** API security · DevSecOps · LLM security
