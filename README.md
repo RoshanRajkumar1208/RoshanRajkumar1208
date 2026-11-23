@@ -24,7 +24,7 @@ Four years of hands-on AppSec at **Oracle**, **Teradata** and **novomind**. M.Sc
 | Built | What it does |
 |---|---|
 | [**RAVEN**](https://github.com/RoshanRajkumar1208/raven) | Open-source REST API security scanner: reads OpenAPI, Swagger, Postman, Blueprint or HAR, checks every endpoint for misconfigurations and contract gaps, reports in HTML / SARIF |
-| [**Secure-Code Prompt Optimizer**](https://roshanrajkumar1208.github.io/#tools) | Evolves LLM prompts (GrIPS × EvoPrompt) so generated Python code has fewer vulnerabilities, scored by SAST |
+| [**Secure Prompt Optimizer**](https://github.com/RoshanRajkumar1208/secure-prompt-optimizer) | Evolves LLM prompts with genetic search (GrIPS × EvoPrompt) so code models write safer code, with Bandit as the fitness function. EvoPrompt: −31% weaknesses per line of code on CodeLlama, −21% on DeepSeek-Coder |
 
 **Focus:** API security · DevSecOps · LLM security
 **Certs:** CEH v11 · OSCP (in progress) · OCI Foundations
