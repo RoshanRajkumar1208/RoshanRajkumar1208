@@ -11,7 +11,7 @@ Host: github.com
 HTTP/1.1 200 OK
 X-Role: Application Security Engineer
 X-Location: Hamburg, Germany
-X-Available-From: 2026-12-01
+X-Available-From: now
 ```
 
 ### Hi, I'm Roshan 👋
